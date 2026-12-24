@@ -1,0 +1,424 @@
+{
+ "packs": [
+  {
+   "pack": 1,
+   "title": "FREE LOVE",
+   "loops": [
+    {
+     "file": "packs/freelv_1.wav",
+     "bpm": 160.0,
+     "name": "FREELV 1",
+     "from": "FREE LOVE",
+     "at_s": 88.7
+    },
+    {
+     "file": "packs/freelv_2.wav",
+     "bpm": 160.0,
+     "name": "FREELV 2",
+     "from": "FREE LOVE",
+     "at_s": 132.2
+    },
+    {
+     "file": "packs/freelv_3.wav",
+     "bpm": 160.0,
+     "name": "FREELV 3",
+     "from": "FREE LOVE",
+     "at_s": 147.2
+    },
+    {
+     "file": "packs/freelv_4.wav",
+     "bpm": 160.0,
+     "name": "FREELV 4",
+     "from": "FREE LOVE",
+     "at_s": 327.2
+    },
+    {
+     "file": "packs/freelv_5.wav",
+     "bpm": 160.0,
+     "name": "FREELV 5",
+     "from": "FREE LOVE",
+     "at_s": 394.7
+    }
+   ]
+  },
+  {
+   "pack": 2,
+   "title": "FREE LOVE + HYDRO",
+   "loops": [
+    {
+     "file": "packs/freelv_6.wav",
+     "bpm": 160.0,
+     "name": "FREELV 6",
+     "from": "FREE LOVE",
+     "at_s": 403.7
+    },
+    {
+     "file": "packs/freelv_7.wav",
+     "bpm": 160.0,
+     "name": "FREELV 7",
+     "from": "FREE LOVE",
+     "at_s": 442.7
+    },
+    {
+     "file": "packs/freelv_8.wav",
+     "bpm": 160.0,
+     "name": "FREELV 8",
+     "from": "FREE LOVE",
+     "at_s": 448.7
+    },
+    {
+     "file": "packs/hydro_1.wav",
+     "bpm": 153.97,
+     "name": "HYDRO 1",
+     "from": "HYDROPHONE",
+     "at_s": 1.9
+    },
+    {
+     "file": "packs/hydro_2.wav",
+     "bpm": 153.97,
+     "name": "HYDRO 2",
+     "from": "HYDROPHONE",
+     "at_s": 19.1
+    }
+   ]
+  },
+  {
+   "pack": 3,
+   "title": "THE END A",
+   "loops": [
+    {
+     "file": "packs/theend_1.wav",
+     "bpm": 147.0,
+     "name": "THEEND 1",
+     "from": "THE END",
+     "at_s": 101.5
+    },
+    {
+     "file": "packs/theend_2.wav",
+     "bpm": 146.93,
+     "name": "THEEND 2",
+     "from": "THE END",
+     "at_s": 124.3
+    },
+    {
+     "file": "packs/theend_3.wav",
+     "bpm": 147.0,
+     "name": "THEEND 3",
+     "from": "THE END",
+     "at_s": 204.3
+    },
+    {
+     "file": "packs/theend_4.wav",
+     "bpm": 146.93,
+     "name": "THEEND 4",
+     "from": "THE END",
+     "at_s": 238.5
+    },
+    {
+     "file": "packs/beauti_1.wav",
+     "bpm": 199.96,
+     "name": "BEAUTI 1",
+     "from": "SO BEAUTIFUL",
+     "at_s": 9.7
+    }
+   ]
+  },
+  {
+   "pack": 4,
+   "title": "THE END B",
+   "loops": [
+    {
+     "file": "packs/theend_5.wav",
+     "bpm": 146.93,
+     "name": "THEEND 5",
+     "from": "THE END",
+     "at_s": 267.9
+    },
+    {
+     "file": "packs/theend_6.wav",
+     "bpm": 146.93,
+     "name": "THEEND 6",
+     "from": "THE END",
+     "at_s": 303.9
+    },
+    {
+     "file": "packs/theend_7.wav",
+     "bpm": 147.0,
+     "name": "THEEND 7",
+     "from": "THE END",
+     "at_s": 365.9
+    },
+    {
+     "file": "packs/theend_8.wav",
+     "bpm": 147.0,
+     "name": "THEEND 8",
+     "from": "THE END",
+     "at_s": 512.9
+    },
+    {
+     "file": "packs/beauti_2.wav",
+     "bpm": 200.06,
+     "name": "BEAUTI 2",
+     "from": "SO BEAUTIFUL",
+     "at_s": 25.3
+    }
+   ]
+  },
+  {
+   "pack": 5,
+   "title": "SO BEAUTIFUL",
+   "loops": [
+    {
+     "file": "packs/beauti_3.wav",
+     "bpm": 200.06,
+     "name": "BEAUTI 3",
+     "from": "SO BEAUTIFUL",
+     "at_s": 162.0
+    },
+    {
+     "file": "packs/beauti_4.wav",
+     "bpm": 199.96,
+     "name": "BEAUTI 4",
+     "from": "SO BEAUTIFUL",
+     "at_s": 165.6
+    },
+    {
+     "file": "packs/beauti_5.wav",
+     "bpm": 199.96,
+     "name": "BEAUTI 5",
+     "from": "SO BEAUTIFUL",
+     "at_s": 195.6
+    },
+    {
+     "file": "packs/beauti_6.wav",
+     "bpm": 199.96,
+     "name": "BEAUTI 6",
+     "from": "SO BEAUTIFUL",
+     "at_s": 270.0
+    },
+    {
+     "file": "packs/beauti_7.wav",
+     "bpm": 199.96,
+     "name": "BEAUTI 7",
+     "from": "SO BEAUTIFUL",
+     "at_s": 430.8
+    },
+    {
+     "file": "packs/beauti_8.wav",
+     "bpm": 199.96,
+     "name": "BEAUTI 8",
+     "from": "SO BEAUTIFUL",
+     "at_s": 438.0
+    }
+   ]
+  },
+  {
+   "pack": 6,
+   "title": "DEJA VU A",
+   "loops": [
+    {
+     "file": "packs/dejavu_1.wav",
+     "bpm": 179.71,
+     "name": "DEJAVU 1",
+     "from": "DEJA VU",
+     "at_s": 29.4
+    },
+    {
+     "file": "packs/dejavu_2.wav",
+     "bpm": 179.98,
+     "name": "DEJAVU 2",
+     "from": "DEJA VU",
+     "at_s": 65.5
+    },
+    {
+     "file": "packs/dejavu_3.wav",
+     "bpm": 179.98,
+     "name": "DEJAVU 3",
+     "from": "DEJA VU",
+     "at_s": 158.9
+    },
+    {
+     "file": "packs/dejavu_4.wav",
+     "bpm": 179.98,
+     "name": "DEJAVU 4",
+     "from": "DEJA VU",
+     "at_s": 211.0
+    },
+    {
+     "file": "packs/dejavu_5.wav",
+     "bpm": 179.98,
+     "name": "DEJAVU 5",
+     "from": "DEJA VU",
+     "at_s": 260.4
+    }
+   ]
+  },
+  {
+   "pack": 7,
+   "title": "DEJA VU B + INDRIYA",
+   "loops": [
+    {
+     "file": "packs/dejavu_6.wav",
+     "bpm": 180.25,
+     "name": "DEJAVU 6",
+     "from": "DEJA VU",
+     "at_s": 279.0
+    },
+    {
+     "file": "packs/dejavu_7.wav",
+     "bpm": 179.98,
+     "name": "DEJAVU 7",
+     "from": "DEJA VU",
+     "at_s": 353.8
+    },
+    {
+     "file": "packs/dejavu_8.wav",
+     "bpm": 179.98,
+     "name": "DEJAVU 8",
+     "from": "DEJA VU",
+     "at_s": 448.6
+    },
+    {
+     "file": "packs/indriy_1.wav",
+     "bpm": 200.32,
+     "name": "INDRIY 1",
+     "from": "INDRIYA",
+     "at_s": 51.8
+    },
+    {
+     "file": "packs/indriy_2.wav",
+     "bpm": 200.02,
+     "name": "INDRIY 2",
+     "from": "INDRIYA",
+     "at_s": 111.8
+    },
+    {
+     "file": "packs/indriy_3.wav",
+     "bpm": 200.02,
+     "name": "INDRIY 3",
+     "from": "INDRIYA",
+     "at_s": 133.4
+    }
+   ]
+  },
+  {
+   "pack": 8,
+   "title": "INDRIYA",
+   "loops": [
+    {
+     "file": "packs/indriy_4.wav",
+     "bpm": 200.02,
+     "name": "INDRIY 4",
+     "from": "INDRIYA",
+     "at_s": 189.7
+    },
+    {
+     "file": "packs/indriy_5.wav",
+     "bpm": 200.02,
+     "name": "INDRIY 5",
+     "from": "INDRIYA",
+     "at_s": 215.0
+    },
+    {
+     "file": "packs/indriy_6.wav",
+     "bpm": 200.42,
+     "name": "INDRIY 6",
+     "from": "INDRIYA",
+     "at_s": 330.1
+    },
+    {
+     "file": "packs/indriy_7.wav",
+     "bpm": 200.02,
+     "name": "INDRIY 7",
+     "from": "INDRIYA",
+     "at_s": 339.7
+    },
+    {
+     "file": "packs/indriy_8.wav",
+     "bpm": 200.02,
+     "name": "INDRIY 8",
+     "from": "INDRIYA",
+     "at_s": 411.7
+    },
+    {
+     "file": "packs/dwhisp_6.wav",
+     "bpm": 155.0,
+     "name": "DWHISP 6",
+     "from": "DARK WHISPR",
+     "at_s": 439.8
+    }
+   ]
+  },
+  {
+   "pack": 9,
+   "title": "DARK WHISPER",
+   "loops": [
+    {
+     "file": "packs/dwhisp_1.wav",
+     "bpm": 155.0,
+     "name": "DWHISP 1",
+     "from": "DARK WHISPR",
+     "at_s": 24.8
+    },
+    {
+     "file": "packs/dwhisp_2.wav",
+     "bpm": 155.0,
+     "name": "DWHISP 2",
+     "from": "DARK WHISPR",
+     "at_s": 94.5
+    },
+    {
+     "file": "packs/dwhisp_3.wav",
+     "bpm": 155.0,
+     "name": "DWHISP 3",
+     "from": "DARK WHISPR",
+     "at_s": 206.0
+    },
+    {
+     "file": "packs/dwhisp_4.wav",
+     "bpm": 155.08,
+     "name": "DWHISP 4",
+     "from": "DARK WHISPR",
+     "at_s": 232.3
+    }
+   ]
+  },
+  {
+   "pack": 10,
+   "title": "DARK WHISPER + ROCKET",
+   "loops": [
+    {
+     "file": "packs/dwhisp_5.wav",
+     "bpm": 155.0,
+     "name": "DWHISP 5",
+     "from": "DARK WHISPR",
+     "at_s": 275.7
+    },
+    {
+     "file": "packs/dwhisp_7.wav",
+     "bpm": 155.0,
+     "name": "DWHISP 7",
+     "from": "DARK WHISPR",
+     "at_s": 489.3
+    },
+    {
+     "file": "packs/dwhisp_8.wav",
+     "bpm": 155.0,
+     "name": "DWHISP 8",
+     "from": "DARK WHISPR",
+     "at_s": 498.6
+    },
+    {
+     "file": "hitech/kozak_190.wav",
+     "bpm": 190,
+     "name": "KOZAK 190"
+    },
+    {
+     "file": "hitech/shchedr_195.wav",
+     "bpm": 195,
+     "name": "SHCHEDR 195"
+    }
+   ]
+  }
+ ]
+}
