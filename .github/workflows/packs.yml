@@ -1,0 +1,68 @@
+# ROCKET HITECH packs: each pack's loops (packs.json, loops/) built into ROCKET HITECH (github.com/AntonRZH/rocket-hitech,
+# branch loaf) as its built-in bank, on every push (or by hand): ten packages, one release (packs-N). This repository
+# is private: the loops are cut from the owner's own records, for his own FM-1.
+name: packs
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pack:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        pack: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: packs}
+      - uses: actions/checkout@v4
+        with: {repository: AntonRZH/rocket-hitech, ref: loaf, path: fw, submodules: recursive}
+      - name: Pillow with raqm (the build's fonts)
+        run: |
+          raqm() { /usr/bin/python3 -c 'from PIL import features; raise SystemExit(not features.check("raqm"))' 2>/dev/null; }
+          raqm || /usr/bin/python3 -m pip install -q --user --break-system-packages Pillow
+          raqm || { sudo apt-get update -qq && sudo apt-get install -y -qq libfribidi0; }
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.jieli
+            ~/fw-AC79_AIoT_SDK
+          key: jieli-${{ runner.os }}-${{ hashFiles('fw/scripts/bootstrap.sh') }}
+      - name: fm1-base, JieLi toolchain and AC79 SDK files
+        working-directory: fw
+        env: {PYTHON: /usr/bin/python3, BOOTSTRAP_USB: 0}
+        run: sh scripts/bootstrap.sh
+      - name: The pack's loops
+        run: python3 packs/make_pack.py ${{ matrix.pack }} fw
+      - name: Firmware
+        working-directory: fw
+        env: {PYTHON: /usr/bin/python3}
+        run: |
+          ./build.sh --release "2.${{ matrix.pack }}" | tee build.log
+          N=$(printf '%02d' ${{ matrix.pack }})
+          T=$(python3 -c "import json;print([p['title'] for p in json.load(open('../packs/packs.json'))['packs'] if p['pack']==${{ matrix.pack }}][0].lower().replace(' + ','-').replace(' ','-'))")
+          mkdir -p ../out && cp app/build/rocket-hitech-2.${{ matrix.pack }}.fwsc "../out/rocket-hitech-pack$N-$T.fwsc"
+          ls -la ../out
+      - uses: actions/upload-artifact@v4
+        with: {name: "pack-${{ matrix.pack }}", path: out/*.fwsc, if-no-files-found: error}
+
+  release:
+    needs: pack
+    if: always()
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {path: dl, pattern: "pack-*", merge-multiple: true}
+      - run: ls -la dl
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: packs-${{ github.run_number }}
+          name: ROCKET HITECH packs ${{ github.run_number }}
+          body: Ten ROCKET HITECH packages, each with its own built-in loops (packs.json). Private, for the owner's FM-1.
+          files: dl/*.fwsc
+          make_latest: true
