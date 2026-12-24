@@ -13,7 +13,8 @@ lines = []
 for l in pack['loops']:
     if l['file'].startswith('packs/'):
         shutil.copy(here / 'loops' / os.path.basename(l['file']), fw / 'breaks' / l['file'])
-    lines.append(f"*=  {l['file']}".ljust(48) + f"{l['bpm']:<8}2     2   {l['name']}")
+    bars = l.get('bars', 2)
+    lines.append(f"*=  {l['file']}".ljust(48) + f"{l['bpm']:<8}{bars:<6}{bars:<4}{l['name']}")
 cat = fw / 'breaks' / 'breaks.txt'
 old = [('-' + s[1:] if s.startswith('*') else s) for s in cat.read_text().split('\n')]
 head = [f"# ROCKET HITECH PACK {n}: {pack['title']} (built by rocket-hitech-packs)"] + lines + ['#']

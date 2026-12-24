@@ -43,7 +43,7 @@
   },
   {
    "pack": 2,
-   "title": "FREE LOVE + HYDRO",
+   "title": "FREE LOVE B",
    "loops": [
     {
      "file": "packs/freelv_6.wav",
@@ -67,18 +67,14 @@
      "at_s": 448.7
     },
     {
-     "file": "packs/hydro_1.wav",
-     "bpm": 153.97,
-     "name": "HYDRO 1",
-     "from": "HYDROPHONE",
-     "at_s": 1.9
+     "file": "hitech/hitech_180.wav",
+     "bpm": 180,
+     "name": "HITECH 180"
     },
     {
-     "file": "packs/hydro_2.wav",
-     "bpm": 153.97,
-     "name": "HYDRO 2",
-     "from": "HYDROPHONE",
-     "at_s": 19.1
+     "file": "hitech/stairs_200.wav",
+     "bpm": 200,
+     "name": "STAIRS 200"
     }
    ]
   },
@@ -417,6 +413,68 @@
      "file": "hitech/shchedr_195.wav",
      "bpm": 195,
      "name": "SHCHEDR 195"
+    }
+   ]
+  },
+  {
+   "pack": 11,
+   "title": "HYDROPHONE",
+   "loops": [
+    {
+     "file": "packs/hydro_1.wav",
+     "bpm": 154.01,
+     "bars": 2,
+     "name": "HYDRO 1 16000Hz",
+     "from": "HydroPhone",
+     "at_s": 0.0
+    },
+    {
+     "file": "packs/hydro_2.wav",
+     "bpm": 154.01,
+     "bars": 2,
+     "name": "HYDRO 2 16000Hz",
+     "from": "HydroPhone",
+     "at_s": 3.2
+    },
+    {
+     "file": "packs/hydro_3.wav",
+     "bpm": 154.01,
+     "bars": 2,
+     "name": "HYDRO 3 16000Hz",
+     "from": "HydroPhone",
+     "at_s": 6.3
+    },
+    {
+     "file": "packs/hydro_4.wav",
+     "bpm": 154.01,
+     "bars": 2,
+     "name": "HYDRO 4 16000Hz",
+     "from": "HydroPhone",
+     "at_s": 9.4
+    },
+    {
+     "file": "packs/hydro_5.wav",
+     "bpm": 154.01,
+     "bars": 2,
+     "name": "HYDRO 5 16000Hz",
+     "from": "HydroPhone",
+     "at_s": 15.6
+    },
+    {
+     "file": "packs/hydro_6.wav",
+     "bpm": 154.01,
+     "bars": 2,
+     "name": "HYDRO 6 16000Hz",
+     "from": "HydroPhone",
+     "at_s": 18.7
+    },
+    {
+     "file": "packs/hydro_7.wav",
+     "bpm": 154.01,
+     "bars": 1,
+     "name": "HYDRO 7 16000Hz",
+     "from": "HydroPhone",
+     "at_s": 21.9
     }
    ]
   }
